@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>松风斋 · 结庐在人境</title>
+  <meta name="description" content="松风斋——一座藏在山水之间的古风个人博客，记录读书、行旅与闲居的日子。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">松</span>
+        <span class="brand-text">
+          <span class="brand-name">松风斋</span>
+          <span class="brand-sub">SONGFENG ZHAI</span>
+        </span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">首页</a></li>
+          <li><a href="posts.html">文章</a></li>
+          <li><a href="about.html">关于</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 页首 · 山水 -->
+  <section class="hero">
+    <div class="hero-mountains" aria-hidden="true">
+      <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%"  stop-color="#f9f5ec"/>
+            <stop offset="70%" stop-color="#f3ecdd"/>
+            <stop offset="100%" stop-color="#efe6d2"/>
+          </linearGradient>
+          <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5a7176" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#9fb0ad" stop-opacity="0.12"/>
+          </linearGradient>
+          <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3f565c" stop-opacity="0.62"/>
+            <stop offset="100%" stop-color="#8fa3a0" stop-opacity="0.10"/>
+          </linearGradient>
+          <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2c3f44" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#74898a" stop-opacity="0.08"/>
+          </linearGradient>
+          <filter id="inkblur"><feGaussianBlur stdDeviation="1.6"/></filter>
+        </defs>
+        <rect width="1200" height="520" fill="url(#sky)"/>
+        <!-- 远山 -->
+        <path filter="url(#inkblur)" fill="url(#m1)"
+          d="M0,340 C90,300 150,250 230,262 C320,276 360,318 450,300 C540,282 580,232 680,244 C780,256 820,302 920,292 C1020,282 1080,246 1200,268 L1200,520 L0,520 Z"/>
+        <!-- 中山 -->
+        <path filter="url(#inkblur)" fill="url(#m2)"
+          d="M0,410 C80,372 140,330 230,342 C330,356 400,392 500,372 C600,352 660,300 780,318 C900,336 960,382 1080,370 C1130,364 1170,348 1200,338 L1200,520 L0,520 Z"/>
+        <!-- 近山 -->
+        <path fill="url(#m3)"
+          d="M0,470 C70,442 130,418 220,428 C330,440 410,470 500,456 C610,440 700,404 810,420 C920,436 1000,466 1100,458 C1140,454 1175,446 1200,438 L1200,520 L0,520 Z"/>
+        <!-- 云 -->
+        <ellipse cx="300" cy="360" rx="180" ry="26" fill="#ffffff" opacity="0.35"/>
+        <ellipse cx="900" cy="330" rx="220" ry="30" fill="#ffffff" opacity="0.30"/>
+        <!-- 孤舟与飞鸟 -->
+        <path d="M560 400 q20 12 40 0 q-20 6 -40 0 Z" fill="#2c3f44" opacity="0.7"/>
+        <path d="M760 250 q8 -8 16 0 M780 240 q8 -8 16 0" stroke="#2c3f44" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <div class="hero-seal"><span>松</span><span>风</span></div>
+      <h1>松风斋</h1>
+      <p class="hero-tagline">结庐在人境 · 而无车马喧</p>
+      <p class="hero-desc">一室茶烟，半窗松影。读书、行旅、闲居，皆入此间。</p>
+    </div>
+  </section>
+
+  <!-- 最新文章 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">近 日 文 章</h2>
+        <p class="section-sub">闲来执笔，聊记浮生</p>
+      </div>
+
+      <div class="post-grid">
+        <a class="post-card fade" href="post-1.html">
+          <span class="post-cat">· 闲居</span>
+          <h3>茶烟一缕</h3>
+          <p>晨起煮水，看茶烟袅袅，竟觉满室生香。人间至味，原是清欢。</p>
+          <div class="post-meta"><span>甲辰年 · 秋</span><span>闲居</span></div>
+        </a>
+        <a class="post-card fade" href="post-2.html">
+          <span class="post-cat">· 听雨</span>
+          <h3>听 雨</h3>
+          <p>夜半风雨骤至，檐下叮咚，如万壑松涛。枕上无眠，遂作此记。</p>
+          <div class="post-meta"><span>甲辰年 · 夏</span><span>随笔</span></div>
+        </a>
+        <a class="post-card fade" href="post-3.html">
+          <span class="post-cat">· 读书</span>
+          <h3>雪夜读书</h3>
+          <p>雪落无声，炉火如豆。展卷一读，不觉东方既白。</p>
+          <div class="post-meta"><span>甲辰年 · 冬</span><span>读书</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于一瞥 -->
+  <section class="section" style="background:var(--paper-deep); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="about-grid">
+        <div class="portrait">松</div>
+        <div>
+          <h2 class="about-name">松风居士</h2>
+          <p class="about-title">读 书 · 行 旅 · 闲 居</p>
+          <div class="about-bio">
+            <p>居江南一隅，有斋曰松风。窗外松影婆娑，室内笔墨安然。</p>
+            <p>好读书而不求甚解，喜远游而每忘归期。偶有所得，便记于此。</p>
+          </div>
+          <div class="tag-list">
+            <span class="tag">读书</span>
+            <span class="tag">山水</span>
+            <span class="tag">茶事</span>
+            <span class="tag">随笔</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="vertical-note">松 风 徐 来 · 心 自 澄 明</div>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="footer-seal">松风</div>
+    <p>© 2026 松风斋 · 浮生若梦，且行且记</p>
+    <ul class="footer-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="posts.html">文章</a></li>
+      <li><a href="about.html">关于</a></li>
+    </ul>
+  </footer>
+
+  <button id="backTop" title="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
