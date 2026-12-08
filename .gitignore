@@ -1,0 +1,9 @@
+# 本地部署辅助文件（含授权令牌），请勿提交
+.deploy/
+.gh_token.txt
+.gh_device.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
